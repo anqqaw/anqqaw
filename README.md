@@ -14,11 +14,9 @@
 
 ### 🚀 What I'm building
 
-| | |
-|---|---|
-| 🤖 **[AinoCRM](https://ainocrm.com)** | A conversational CRM that builds the picture of every deal from emails, meetings and what the rep says. Web, iOS and Android. |
-| 🍈 **[Yubari](https://yubari.ai)** | Gift tracking for the people in your life: relatives, friends and business contacts. |
-| ⚽ **Supersonar** | Training load and wellness tracking for sports teams. |
+- 🤖 **[AinoCRM](https://ainocrm.com)** · a conversational CRM that builds the picture of every deal from emails, meetings and what the rep says. Web, iOS and Android.
+- 🍈 **[Yubari](https://yubari.ai)** · gift tracking for the people in your life: relatives, friends and business contacts.
+- ⚽ **Supersonar** · training load and wellness tracking for sports teams.
 
 <br/>
 
