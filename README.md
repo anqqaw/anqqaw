@@ -7,7 +7,6 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/aarni-klemetti-a97135236/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <img src="https://img.shields.io/badge/Espoo,_Finland-1f2328?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Espoo, Finland" />
 </p>
 
 <br/>
