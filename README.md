@@ -1,16 +1,29 @@
-# 👋 Hi, I'm Aarni
+<h1 align="center">Hi, I'm Aarni 👋</h1>
 
-Student at Aalto University who likes building software that people actually use.
+<p align="center">
+  Electrical engineering / information technology student at Aalto University<br/>
+  Building full-stack web and mobile apps that people actually use
+</p>
 
-## 🛠️ What I'm working on
+<p align="center">
+  <a href="https://www.linkedin.com/in/aarni-klemetti-a97135236/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <img src="https://img.shields.io/badge/Espoo,_Finland-1f2328?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Espoo, Finland" />
+</p>
 
-- **Supersonar**: a training load and wellness app for sports teams. I build features across the stack, from the database to the phone screen.
-- Studying electrical engineering / information technology at Aalto.
+<br/>
 
-## 💻 Tech I use
+### 🚀 What I'm building
 
-TypeScript · React · Node.js · PostgreSQL · Prisma · Tailwind CSS · Playwright
+| | |
+|---|---|
+| 🤖 **[AinoCRM](https://ainocrm.com)** | A conversational CRM that builds the picture of every deal from emails, meetings and what the rep says. Web, iOS and Android. |
+| 🍈 **[Yubari](https://yubari.ai)** | Gift tracking for the people in your life: relatives, friends and business contacts. |
+| ⚽ **Supersonar** | Training load and wellness tracking for sports teams. |
 
-## 📫 Get in touch
+<br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aarni-klemetti-a97135236/)
+### 🛠️ Tech I work with
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,react,nodejs,postgres,prisma,tailwind,vite,docker,swift,python,git&perline=11" alt="TypeScript, React, Node.js, PostgreSQL, Prisma, Tailwind CSS, Vite, Docker, Swift, Python, Git" />
+</p>
